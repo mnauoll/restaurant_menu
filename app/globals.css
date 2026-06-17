@@ -24,3 +24,23 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+body {
+  background: #fff8fb;
+  color: #5f4b56;
+}
+
+input {
+  background: white;
+}
+
+table {
+  background: white;
+}
+
+body {
+  background: linear-gradient(
+    135deg,
+    #fff8fb,
+    #ffeef7
+  );
+}
